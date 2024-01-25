@@ -1,1 +1,1 @@
-![photo-1512909006721-3d6018887383](https://github.com/ka-MS/GodOfJava/assets/108412831/a5c37c23-9b2d-44ec-85fe-a88d45ce6f40){: width="100%" height="60%"}
+![DALL·E 2024-01-25 15 27 41 - Create an image of a rocket delivering a package, similar to the previous image but with a 6_2 aspect ratio  The rocket should have a red nose cone an](https://github.com/ka-MS/GodOfJava/assets/108412831/76accff1-7dd8-4531-9a25-ea3f45efd205)
