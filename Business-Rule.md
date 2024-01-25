@@ -69,7 +69,7 @@
 
 ---------
 
-### 📝 Class Naming Convention
+### 📝 Code Convention
 
 * 구글 자바 코드 컨벤션을 사용합니다.
 
